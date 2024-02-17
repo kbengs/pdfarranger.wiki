@@ -1,4 +1,4 @@
-**Supported features**
+## Supported features
 * Open one or several PDF documents
 * Visually see all PDF pages side by side
 * Zoom in/out
@@ -31,6 +31,8 @@
 * Fullscreen and Zoom fit
 * Light or dark theme
 * Translated into several languages
+
+## General
 
 **Open PDF documents**
 * Open: Opens the files in a new empty instance
@@ -80,7 +82,7 @@
 **Add margins**
 * Merge pages, set columns and rows to 1, set margin in mm
 
-**Preserving of outlines and links**
+## Preserving of outlines and links
 * Requires pikepdf >= 8.0
 * Can be preserved for first opened document except for the following actions
   * Page size (changed), if page has links
