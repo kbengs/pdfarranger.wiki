@@ -1,6 +1,3 @@
-### User Manual for PDF Arranger 1.11/2.0
-
-
 **Supported features**
 * Open one or several PDF documents
 * Visually see all PDF pages side by side
