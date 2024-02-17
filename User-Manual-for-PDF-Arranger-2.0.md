@@ -82,6 +82,18 @@
 **Add margins**
 * Merge pages, set columns and rows to 1, set margin in mm
 
+## Customization of keyboard shortcuts
+
+You can change the default keyboard shortcuts. To do so, set `enable_custom` to `true` and edit the shortcuts in `config.ini` in the `[accelerators]` section.
+
+*   For Linux: `~/.config/pdfarranger/config.ini`
+*   For Windows installer version: `C:\Users\username\AppData\Roaming\pdfarranger\config.ini`
+*   For Windows portable version, the file is located in the same folder as pdfarranger.exe. Optionally, this file can be removed. The application will then use the same config file location as in the installer version.
+
+## Set custom language
+
+Language can be selected in the `Preferences` dialog. (PDF Arranger > 1.9.2)
+
 ## Preserving of outlines and links
 * Requires pikepdf >= 8.0
 * Can be preserved for first opened document except for the following actions
